@@ -154,6 +154,4 @@ This system is open-source under the **MIT License**.
 
 *If AetherOps redefined your operational vision, consider starring ⭐ the repository.*
 
-Developed with ❤️ by [Ismail Sajid](https://github.com/Ismail-2001)
-
 </div>
